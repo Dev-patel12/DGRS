@@ -1,0 +1,119 @@
+/* Animations */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Page Layout */
+.logout-container {
+  background-color: #f9fbfd;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  animation: fadeInScale 0.5s ease-in-out;
+}
+
+/* Card Styling */
+.logout-card {
+  background-color: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+  border-left: 5px solid #3f72af;
+  animation: fadeInScale 0.6s ease-in-out;
+}
+
+.logout-card h2 {
+  color: #003366;
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  animation: fadeInScale 0.8s ease-in-out;
+}
+
+/* Button Container */
+.logout-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+/* Logout Button */
+.logout-btn {
+  background-color: #3f72af;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logout-btn:hover {
+  background-color: #2c5d94;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(63, 114, 175, 0.3);
+}
+
+/* Cancel Button */
+.cancel-btn {
+  background-color: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cancel-btn:hover {
+  background-color: #c8c8c8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Icon inside button */
+.icon {
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .logout-card {
+    padding: 1.5rem;
+  }
+
+  .logout-buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .logout-btn,
+  .cancel-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

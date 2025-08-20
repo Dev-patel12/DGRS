@@ -1,0 +1,98 @@
+/* Sidebar */
+.admin-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background-color: #003366;
+  color: #ffffff;
+  padding: 20px;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+/* Sidebar title */
+.sidebar-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: #fff;
+}
+
+/* Sidebar menu */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar-menu li:hover {
+  background-color: #1a4d80;
+}
+
+.menu-icon {
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+/* Hamburger Button (Hidden by default on desktop) */
+.hamburger-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #003366;
+  color: #fff;
+  border: none;
+  padding: 10px 12px;
+  font-size: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 1100;
+  display: none; /* Hidden on desktop */
+}
+
+/* Close Button (Hidden on desktop) */
+.close-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 20px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+
+/* Responsive: Small screens only */
+@media screen and (max-width: 768px) {
+  .admin-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .admin-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .hamburger-btn {
+    display: block;
+  }
+
+  .close-btn {
+    display: block;
+  }
+}

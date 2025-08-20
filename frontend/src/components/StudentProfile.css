@@ -1,0 +1,133 @@
+/* Animations */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulseBorder {
+  0% {
+    box-shadow: 0 0 0 0 rgba(63, 114, 175, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(63, 114, 175, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(63, 114, 175, 0);
+  }
+}
+
+/* Base layout */
+.profile-page {
+  background-color: #f9fbfd;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  animation: fadeInScale 0.5s ease-in-out;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #3f72af;
+  animation: fadeInScale 0.8s ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Profile Header */
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+  animation: fadeInScale 1s ease-in-out;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3f72af;
+  margin-bottom: 0.8rem;
+  animation: pulseBorder 2.5s infinite;
+}
+
+/* Student Name */
+.profile-header h3 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #003366;
+  animation: fadeInScale 1.2s ease;
+}
+
+/* Department under name */
+.department {
+  color: #3f72af;
+  font-weight: 500;
+  font-size: 0.95rem;
+  animation: fadeInScale 1.3s ease-in;
+}
+
+/* Profile Details Section */
+.profile-details {
+  text-align: left;
+  margin-top: 1rem;
+  animation: fadeInScale 1.4s ease;
+}
+
+.profile-details p {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+  color: #333;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.profile-details p:hover {
+  color: #3f72af;
+  font-weight: 500;
+  transform: scale(1.01);
+}
+
+.profile-details strong {
+  color: #003366;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 1.2rem;
+  }
+
+  .profile-header h3 {
+    font-size: 1.4rem;
+  }
+
+  .profile-img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .profile-details p {
+    font-size: 0.9rem;
+  }
+}
